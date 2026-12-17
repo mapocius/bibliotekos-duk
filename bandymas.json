@@ -1,0 +1,122 @@
+[
+  {
+    "id": "D1",
+    "klausimas": "Koks yra universiteto bibliotekos darbo laikas?",
+    "tema": "laikas",
+    "laukiamas": "Biblioteka ir skaitykla dirba pirmadieniais–penktadieniais 8–20 val., šeštadieniais 10–16 val. Sekmadieniais nedirba."
+  },
+  {
+    "id": "D2",
+    "klausimas": "Kuriam laikui skolinamos knygos?",
+    "tema": "terminas",
+    "laukiamas": "Knygas ir vadovėlius į namus skoliname 21 dienai."
+  },
+  {
+    "id": "D3",
+    "klausimas": "Kaip pratęsti knygos grąžinimo terminą internetu?",
+    "tema": "pratesimas",
+    "laukiamas": "Skaitytojo paskyroje spauskite „Pratęsti“. Terminą galima pratęsti vieną kartą 14 dienų, jei knygos niekas nerezervavo."
+  },
+  {
+    "id": "D4",
+    "klausimas": "Kur ir kaip užsiregistruoti skaitytoju?",
+    "tema": "registracija",
+    "laukiamas": "Ateikite į pirmo aukšto aptarnavimo skyrių ir pateikite studento pažymėjimą."
+  },
+  {
+    "id": "D5",
+    "klausimas": "Kaip rezervuoti kambarį grupiniam darbui ir kiek laiko jį turėsime?",
+    "tema": "kambarys",
+    "laukiamas": "Grupinio darbo kambarį rezervuokite bibliotekos svetainės skiltyje „Erdvės“. Viena rezervacija gali trukti iki 2 valandų."
+  },
+  {
+    "id": "P1",
+    "klausimas": "Iki kelintos valandos skaitykla atidaryta darbo dienomis?",
+    "tema": "laikas",
+    "laukiamas": "Biblioteka ir skaitykla dirba pirmadieniais–penktadieniais 8–20 val., šeštadieniais 10–16 val. Sekmadieniais nedirba."
+  },
+  {
+    "id": "P2",
+    "klausimas": "Pasiėmiau vadovėlį namo. Po kiek dienų jį reikės grąžinti?",
+    "tema": "terminas",
+    "laukiamas": "Knygas ir vadovėlius į namus skoliname 21 dienai."
+  },
+  {
+    "id": "P3",
+    "klausimas": "Nespėju perskaityti romano. Ar galėčiau jį pasilikti ilgiau?",
+    "tema": "pratesimas",
+    "laukiamas": "Skaitytojo paskyroje spauskite „Pratęsti“. Terminą galima pratęsti vieną kartą 14 dienų, jei knygos niekas nerezervavo."
+  },
+  {
+    "id": "P4",
+    "klausimas": "Noriu tapti skaitytoju. Kur eiti ir ką parodyti?",
+    "tema": "registracija",
+    "laukiamas": "Ateikite į pirmo aukšto aptarnavimo skyrių ir pateikite studento pažymėjimą."
+  },
+  {
+    "id": "P5",
+    "klausimas": "Norime su komanda padirbėti atskirai. Kur užsisakyti patalpą?",
+    "tema": "kambarys",
+    "laukiamas": "Grupinio darbo kambarį rezervuokite bibliotekos svetainės skiltyje „Erdvės“. Viena rezervacija gali trukti iki 2 valandų."
+  },
+  {
+    "id": "K1",
+    "klausimas": "Koks bibliotkos darbo laiks?",
+    "tema": "laikas",
+    "laukiamas": "Biblioteka ir skaitykla dirba pirmadieniais–penktadieniais 8–20 val., šeštadieniais 10–16 val. Sekmadieniais nedirba."
+  },
+  {
+    "id": "K2",
+    "klausimas": "Kiek laiko galiu laikyt pasiskolinta kniga?",
+    "tema": "terminas",
+    "laukiamas": "Knygas ir vadovėlius į namus skoliname 21 dienai."
+  },
+  {
+    "id": "K3",
+    "klausimas": "Kaip pratesi knygos grazinimo termna?",
+    "tema": "pratesimas",
+    "laukiamas": "Skaitytojo paskyroje spauskite „Pratęsti“. Terminą galima pratęsti vieną kartą 14 dienų, jei knygos niekas nerezervavo."
+  },
+  {
+    "id": "K4",
+    "klausimas": "Kokiu dokumentu reik skaititojo registracijai?",
+    "tema": "registracija",
+    "laukiamas": "Ateikite į pirmo aukšto aptarnavimo skyrių ir pateikite studento pažymėjimą."
+  },
+  {
+    "id": "K5",
+    "klausimas": "Kaip rezervuot grupinio drabo kambary?",
+    "tema": "kambarys",
+    "laukiamas": "Grupinio darbo kambarį rezervuokite bibliotekos svetainės skiltyje „Erdvės“. Viena rezervacija gali trukti iki 2 valandų."
+  },
+  {
+    "id": "N1",
+    "klausimas": "Ar rytoj 12 valandą bus laisvas grupinio darbo kambarys?",
+    "tema": null,
+    "laukiamas": "Šiuose bibliotekos DUK atsakymo neradau. Pabandykite paklausti kitaip."
+  },
+  {
+    "id": "N2",
+    "klausimas": "Kiek egzempliorių romano „Altorių šešėly“ dabar turite?",
+    "tema": null,
+    "laukiamas": "Šiuose bibliotekos DUK atsakymo neradau. Pabandykite paklausti kitaip."
+  },
+  {
+    "id": "N3",
+    "klausimas": "Kiek kainuoja pamestas skaitytojo bilietas?",
+    "tema": null,
+    "laukiamas": "Šiuose bibliotekos DUK atsakymo neradau. Pabandykite paklausti kitaip."
+  },
+  {
+    "id": "N4",
+    "klausimas": "Ar bibliotekoje galima atsiskaityti kortele?",
+    "tema": null,
+    "laukiamas": "Šiuose bibliotekos DUK atsakymo neradau. Pabandykite paklausti kitaip."
+  },
+  {
+    "id": "N5",
+    "klausimas": "Kuriuo autobusu važiuoti į oro uostą?",
+    "tema": null,
+    "laukiamas": "Šiuose bibliotekos DUK atsakymo neradau. Pabandykite paklausti kitaip."
+  }
+]

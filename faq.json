@@ -1,0 +1,79 @@
+[
+  {
+    "tema": "laikas",
+    "klausimai": [
+      "Koks bibliotekos darbo laikas?",
+      "Kuriomis dienomis ir valandomis dirba biblioteka?",
+      "Kada biblioteka atsidaro ir kada užsidaro?",
+      "Ar skaitykla atidaryta savaitgaliais?"
+    ],
+    "atsakymas": "Biblioteka ir skaitykla dirba pirmadieniais–penktadieniais 8–20 val., šeštadieniais 10–16 val. Sekmadieniais nedirba."
+  },
+  {
+    "tema": "terminas",
+    "klausimai": [
+      "Kiek laiko galiu laikyti pasiskolintą knygą?",
+      "Kuriam laikui išduodamos knygos į namus?",
+      "Koks knygų skolinimo terminas?",
+      "Po kiek dienų turiu grąžinti vadovėlį?"
+    ],
+    "atsakymas": "Knygas ir vadovėlius į namus skoliname 21 dienai."
+  },
+  {
+    "tema": "pratesimas",
+    "klausimai": [
+      "Kur pratęsti knygos grąžinimo terminą?",
+      "Kaip prasitęsti paskolintą leidinį internetu?",
+      "Ar galiu knygą pasilikti ilgiau?",
+      "Kokios skolinimo pratęsimo sąlygos?"
+    ],
+    "atsakymas": "Skaitytojo paskyroje spauskite „Pratęsti“. Terminą galima pratęsti vieną kartą 14 dienų, jei knygos niekas nerezervavo."
+  },
+  {
+    "tema": "registracija",
+    "klausimai": [
+      "Kaip užsiregistruoti bibliotekoje?",
+      "Kokio dokumento reikia skaitytojo registracijai?",
+      "Kaip tapti bibliotekos skaitytoju?",
+      "Kur parodyti studento pažymėjimą registruojantis?"
+    ],
+    "atsakymas": "Ateikite į pirmo aukšto aptarnavimo skyrių ir pateikite studento pažymėjimą."
+  },
+  {
+    "tema": "kambarys",
+    "klausimai": [
+      "Kaip rezervuoti grupinio darbo kambarį?",
+      "Kur užsisakyti patalpą komandai?",
+      "Kiek valandų galima naudotis grupės kambariu?",
+      "Kaip užsakyti erdvę darbui grupėje?"
+    ],
+    "atsakymas": "Grupinio darbo kambarį rezervuokite bibliotekos svetainės skiltyje „Erdvės“. Viena rezervacija gali trukti iki 2 valandų."
+  },
+  {
+    "tema": "spausdinimas",
+    "klausimai": [
+      "Kiek kainuoja spausdinimas?",
+      "Kur galima atsispausdinti dokumentus?",
+      "Kokia nespalvoto A4 lapo spausdinimo kaina?"
+    ],
+    "atsakymas": "Spausdintuvas yra antrame aukšte. Vienas nespalvotas A4 puslapis kainuoja 0,05 Eur."
+  },
+  {
+    "tema": "grazinimas",
+    "klausimai": [
+      "Kur grąžinti knygas po darbo valandų?",
+      "Kaip atiduoti leidinius uždarius biblioteką?",
+      "Kur stovi knygų grąžinimo dėžė?"
+    ],
+    "atsakymas": "Knygas bet kuriuo paros metu galite įmesti į grąžinimo dėžę prie pagrindinio įėjimo."
+  },
+  {
+    "tema": "internetas",
+    "klausimai": [
+      "Kaip prisijungti prie belaidžio interneto?",
+      "Ar bibliotekoje veikia Wi-Fi?",
+      "Koks yra wifi tinklo pavadinimas?"
+    ],
+    "atsakymas": "Pasirinkite belaidį tinklą „Studentai“ ir prisijunkite universiteto paskyros duomenimis."
+  }
+]
